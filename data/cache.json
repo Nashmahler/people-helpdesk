@@ -1,0 +1,78 @@
+{
+ "0b0d5f0abf2e9ca1915f9033f4a28e7b394847ed31c6dac392eb244f1cc9696d": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, marriage is a qualifying life event, so you can change your benefits to add your spouse, but only within 30 days of your marriage. Outside open enrollment, this window is the only time you can make the change.\", \"rule\": \"5.4\", \"quote\": \"Outside open enrollment, you can change benefits only within 30 days of a qualifying life event, such as marriage, birth or loss of other coverage.\"}"
+ },
+ "16faa1fbb945c56d32d15c82251a48bb4d40ea7fb154fa1887b87fedd3960a7f": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Employees who have been at Juniper Labs for at least 90 days get 16 weeks of fully paid parental leave after the birth, adoption or foster placement of a child. Leave can be taken all at once or split into up to two blocks, used within 12 months of the child's arrival.\", \"rule\": \"4.1\", \"quote\": \"Employees who have been at Juniper Labs for at least 90 days get 16 weeks of fully paid parental leave after the birth, adoption or foster placement of a child.\"}"
+ },
+ "1837caec0f91f355aa1285e75555a62e142161538c9665ffc7968c3878855c99": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"If July 4th falls on a Saturday, the company holiday is observed on the Friday before, which is July 3rd. Independence Day is one of Juniper Labs' paid holidays.\", \"rule\": \"2.2\", \"quote\": \"If a holiday falls on a Saturday, it is observed the Friday before.\"}"
+ },
+ "20e6a4d227bc20ea125092c718044c42ae916b69e2ded4bb94c57a9f4eaeb09e": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\", \"rule\": \"5.3\", \"quote\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\"}"
+ },
+ "3eb7015319a6bd04b9b3705e7fb5fd15a5b407a408f337bfac0b17b9ab2c34c2": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, you can use a sick day to take your child to the doctor. Sick days can be used for medical appointments and for caring for a family member.\", \"rule\": \"3.2\", \"quote\": \"Sick days can be used for your own illness, medical appointments, or caring for a family member.\"}"
+ },
+ "538f982b339200f3c1f73e5097b150e4fccd2eef2376330026ebf423819ba37d": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
+ "5f3058ce52c30eec2f7f7237b7d94f9bd1c50d890b2ed680d2b0dcc40f0ba98b": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Carried-over PTO days expire on March 31. Up to 5 unused PTO days can carry over into the next year.\", \"rule\": \"1.2\", \"quote\": \"Carried-over days expire on March 31.\"}"
+ },
+ "6454dceea3fbf44a6f048171b7d0fed5b6a98055cf06a76b22a47daca0973aa5": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, up to 5 unused PTO days carry over into the next year. Carried-over days expire on March 31.\", \"rule\": \"1.2\", \"quote\": \"Up to 5 unused PTO days carry over into the next year. Carried-over days expire on March 31.\"}"
+ },
+ "6762002771a065d4a3e4ece9b46db193d64021a4882bc1645f4db2db920d5202": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Full-time employees earn 20 days of paid time off per calendar year, accrued at 1.67 days per month.\", \"rule\": \"1.1\", \"quote\": \"Full-time employees earn 20 days of paid time off per calendar year, accrued at 1.67 days per month.\"}"
+ },
+ "7f919933d9943abe99c625e3f2759b58e2a340ed9649bb6b3b1ed35c2819cf3a": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Juniper Labs matches 100% of your contributions up to 4% of your salary.\", \"rule\": \"6.2\", \"quote\": \"Juniper Labs matches 100% of contributions up to 4% of salary.\"}"
+ },
+ "80996676766699af07a8ed4713558cd4af13af2809df29f380ec9b50e1473295": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
+ "8e7e7099728922e1bbb39f3b162e3eda100371eaaed55dac0b507b5f2e1d94cb": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"The home office stipend is $500. It is a one-time payment for each employee, available within their first 60 days, and can be used for items like a monitor, desk, or chair.\", \"rule\": \"9.2\", \"quote\": \"Each employee gets a one-time $500 home office stipend in their first 60 days, for items like a monitor, desk or chair.\"}"
+ },
+ "b5c926e81eb5a6afaacf0c3424aae986159403811942e6299c87c831d2727f1b": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"W-2s are tax forms, and tax forms are stored in BambooHR under My Info > Pay.\", \"rule\": \"7.3\", \"quote\": \"Pay stubs and tax forms are in BambooHR under My Info > Pay.\"}"
+ },
+ "bf3970e885aaf8ba9dffa1ea5d44b62b18a494c7d3d22791f7e349e6120149b8": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, each employee gets one floating holiday per year. They can use it on any day that matters to them, but it does not carry over to the next year.\", \"rule\": \"2.3\", \"quote\": \"Each employee also gets one floating holiday per year to use on any day that matters to them. It does not carry over.\"}"
+ },
+ "c8d2edb19f175c209537623e3e9ad77f3f8d0ea449e0178fbc83eda42039cff5": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Your medical, dental and vision coverage starts on the first day of the month after your start date.\", \"rule\": \"5.1\", \"quote\": \"Medical, dental and vision coverage start on the first day of the month after your start date.\"}"
+ },
+ "db7b30d3003e3ec720e4853d857f3b932560f2a4b4d434bbfd6c98aeaf3daf05": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Employees are paid twice a month, on the 15th and the last day of the month. If payday falls on a weekend or holiday, pay arrives the business day before.\", \"rule\": \"7.1\", \"quote\": \"Employees are paid twice a month, on the 15th and the last day of the month.\"}"
+ },
+ "ddb8f4f5e21290241990da49e43fc9a40803400b0b8a5efa97d2a197cb90e29d": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Working from Portugal for a month is more than 14 days, so you need written approval from the People team before you go. Without that approval, the stay is not permitted under the handbook.\", \"rule\": \"10.3\", \"quote\": \"Working from outside the United States for more than 14 days in a year needs written approval from the People team.\"}"
+ },
+ "e5af263ef2da0805c1c6480f1608a67f0134b36e796a287d5befebe3599d5de8": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"No, you don't need a doctor's note for a two-day absence. A doctor's note is only required for absences longer than three consecutive working days.\", \"rule\": \"3.3\", \"quote\": \"A doctor's note is only needed for absences longer than three consecutive working days.\"}"
+ },
+ "ea0eb1f92a874797b12d65adf73f691555e3f729c838b20c95367c969c33ea43": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes. Any work expense over $500 needs your manager's approval before you buy it, and a $700 monitor is over that limit.\", \"rule\": \"8.2\", \"quote\": \"Expenses over $500 need your manager's approval before you buy.\"}"
+ }
+}
