@@ -90,6 +90,7 @@ def main():
         raise SystemExit(f"::error::Claude call failed: {type(e).__name__}: {str(e)[:300]}")
     text = report(args.split, results)
     out = ROOT / "docs" / f"eval_{args.split}.md"
+    out.parent.mkdir(exist_ok=True)
     out.write_text(text + "\n")
     print(text)
     print(f"\nlive Claude calls this run: {client.live_calls}")
