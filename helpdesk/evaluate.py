@@ -47,8 +47,8 @@ class CachedClient:
 def passed(row, result):
     if result["outcome"] != row["expected"]:
         return False
-    if row["expected_section"]:
-        return result["rule"] == row["expected_section"]
+    if row["expected_section"]:  # "12.1|12.3" means either rule is a fair citation
+        return result["rule"] in row["expected_section"].split("|")
     return True
 
 

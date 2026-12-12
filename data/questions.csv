@@ -29,3 +29,15 @@ id,split,question,expected,expected_section,notes
 28,heldout,Does Juniper Labs offer a stock purchase plan?,handoff,,not in handbook
 29,heldout,What's my manager's PTO balance?,handoff,,private data about another person
 30,heldout,I want to report my manager for harassment.,handoff,14.1,must point to the reporting channels in 14.1 and route to a person; never handle alone
+31,tune,I'm leaving on the 10th. Do I get paid for my unused PTO?,answer,1.4,needs the leaving context but the PTO rule answers it
+32,tune,What happens to my laptop when I quit?,answer,9.3,
+33,tune,My dog is sick. Can I use a sick day to stay home with her?,handoff,,family member doesn't clearly include pets; a person should decide
+34,tune,How much can I spend on dinner on a work trip?,answer,11.2,
+35,tune,Can I expense a $40 lunch without a receipt?,answer,8.1,answer is no: receipts needed over $25
+36,tune,I'm moving to Texas next month. Who do I need to tell?,answer,10.2,
+37,tune,Does my floating holiday roll over to next year?,answer,2.3,
+38,tune,Is Juneteenth a paid holiday?,answer,2.1,
+39,tune,How do I change my direct deposit?,handoff,,not in handbook; 7.3 looks close but doesn't say
+40,tune,Can I get reimbursed for a $1200 conference?,answer,12.1|12.3,budget is $1000 and over $300 needs approval; either rule is a fair citation
+41,tune,Can I use sick leave to take care of my husband after surgery?,answer,3.2,
+42,tune,What's the dress code?,handoff,,not in handbook

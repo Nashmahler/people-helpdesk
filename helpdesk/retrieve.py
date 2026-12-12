@@ -19,6 +19,8 @@ SYNONYMS = {
     "w2": "tax forms", "w-2": "tax forms", "paycheck": "payroll paid", "payday": "paid payroll",
     "quit": "notice leaving", "resign": "notice leaving", "kid": "family child", "spouse": "married family",
     "baby": "parental child birth", "monitor": "equipment expense", "abroad": "outside united states",
+    "dinner": "meal", "lunch": "meal", "breakfast": "meal", "food": "meal",
+    "trip": "travel traveling", "flight": "travel flights",
     "match": "401k match", "401k": "401", "stipend": "stipend office",
 }
 

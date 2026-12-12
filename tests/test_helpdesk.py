@@ -35,7 +35,8 @@ def test_search_finds_labeled_rule_for_tuning_questions():
     idx = Index(load_rules())
     for row in csv.DictReader(open(ROOT / "data" / "questions.csv")):
         if row["split"] == "tune" and row["expected"] == "answer":
-            assert row["expected_section"] in [r["id"] for r in idx.search(row["question"])], row["question"]
+            found = [r["id"] for r in idx.search(row["question"])]
+            assert set(row["expected_section"].split("|")) & set(found), row["question"]
 
 
 def test_good_answer_with_exact_quote():
