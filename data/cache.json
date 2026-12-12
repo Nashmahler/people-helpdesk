@@ -27,9 +27,17 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"If July 4th falls on a Saturday, the company holiday is observed on the Friday before, which is July 3rd. Independence Day is one of Juniper Labs' paid holidays.\", \"rule\": \"2.2\", \"quote\": \"If a holiday falls on a Saturday, it is observed the Friday before.\"}"
  },
+ "19586e915e270f82e36a6cefc5b9f0508edb28477c834df7f6b2ca5060d460ff": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"The daily meal allowance while traveling is $75 per day.\", \"rule\": \"11.2\", \"quote\": \"The meal allowance while traveling is $75 per day.\"}"
+ },
  "1bfcddb3452906bc928f17f95d8ec6dbba0030472ad9b6cfdba03e39ac04f80c": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Independence Day is a company holiday, and when it falls on a Saturday it is observed the Friday before. So if July 4th is a Saturday, you get off Friday, July 3rd.\", \"rule\": \"2.2\", \"quote\": \"If a holiday falls on a Saturday, it is observed the Friday before.\"}"
+ },
+ "1e60bb23110b2bf54f23d258b088ddd2d8cce5117345d08a32e1e72a34d6c226": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"You should give at least two weeks' notice to your manager and the People team before you leave Juniper Labs.\", \"rule\": \"13.1\", \"quote\": \"Please give at least two weeks' notice to your manager and the People team.\"}"
  },
  "1f01fce15dc1e485b1da70a7d90e097115f5be84f4214f3d7f5c35fb0673d84e": {
   "stop_reason": "end_turn",
@@ -39,13 +47,25 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\", \"rule\": \"5.3\", \"quote\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\"}"
  },
+ "29333a64ba573bbc616f66bf4a158c05ceb905097b5159d408ed16ef48ef7659": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, the company match vests immediately, so employees have full ownership of the match as soon as it is contributed.\", \"rule\": \"6.3\", \"quote\": \"The company match vests immediately.\"}"
+ },
  "2b15e5afa396311a0b69414e2ae91677cca09630c7769f27210f039ecad9075e": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"There is no separate dinner limit. Dinner falls under the travel meal allowance of $75 per day, which covers all of your meals while traveling.\", \"rule\": \"11.2\", \"quote\": \"The meal allowance while traveling is $75 per day.\"}"
  },
+ "2d9623e824deff8bb45de33ad69ca1c8fd8933dbf39afa974fdf3c1a55e2f4c4": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Juniper Labs observes 11 paid company holidays. Employees also get one separate floating holiday per year, which does not carry over.\", \"rule\": \"2.1\", \"quote\": \"Juniper Labs observes 11 paid holidays\"}"
+ },
  "2ecb4fc93934325afbd64b90264c92ceec39327fd09e162c0c3f1b92a83fe1c9": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes. Expenses over $500 need your manager's approval before you buy, and a $700 monitor is over that limit.\", \"rule\": \"8.2\", \"quote\": \"Expenses over $500 need your manager's approval before you buy.\"}"
+ },
+ "30977ad3b25dad7eef50cfb505e52e2900772cc0730272f295a84f8cb24f4802": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"You must submit expenses in Ramp within 30 days of the purchase. Anything over $25 also needs a receipt.\", \"rule\": \"8.1\", \"quote\": \"Submit expenses in Ramp within 30 days of the purchase, with a receipt for anything over $25.\"}"
  },
  "35bca67bc33161ee28a603cf0d202f38d61c112284e925693e83ab37c84584ef": {
   "stop_reason": "end_turn",
@@ -203,6 +223,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"You must return your laptop within 10 days of your last day. Broken or lost laptops are handled separately by opening a ticket in the #it-help Slack channel.\", \"rule\": \"9.3\", \"quote\": \"Laptops must be returned within 10 days of your last day.\"}"
  },
+ "9509be2fa2a1621109474d2dd2d54289a66990ad607a210fdf29b5f6b8bb7fda": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Your benefits end on the last day of the month in which your employment ends. If your last day is the 10th, your coverage ends on the last day of that same month.\", \"rule\": \"13.3\", \"quote\": \"Benefits end on the last day of the month in which your employment ends.\"}"
+ },
  "9544113d5be7c34cc54f810c82c4dc23c5c94b05bc9182be006a12f9b73f0fd5": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"No, you don't need a doctor's note for a two-day absence. A doctor's note is only required for absences longer than three consecutive working days.\", \"rule\": \"3.3\", \"quote\": \"A doctor's note is only needed for absences longer than three consecutive working days.\"}"
@@ -271,6 +295,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes, each employee gets one floating holiday per year. They can use it on any day that matters to them, but it does not carry over to the next year.\", \"rule\": \"2.3\", \"quote\": \"Each employee also gets one floating holiday per year to use on any day that matters to them. It does not carry over.\"}"
  },
+ "c5a388799cf9fbb4b49ea3f7b6e495073446b1034c9e356c0bec2a8bf6252bc0": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
  "c79e0f4c274cb1f901fb3ff6faa8de69700f88b73aa148956f9c3c39e9d0c7a8": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": false}"
@@ -310,6 +338,10 @@
  "db7b30d3003e3ec720e4853d857f3b932560f2a4b4d434bbfd6c98aeaf3daf05": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Employees are paid twice a month, on the 15th and the last day of the month. If payday falls on a weekend or holiday, pay arrives the business day before.\", \"rule\": \"7.1\", \"quote\": \"Employees are paid twice a month, on the 15th and the last day of the month.\"}"
+ },
+ "dc7cb0491f54ad98e7f024b3ec0f2a4f222747ce7922ce33da421f872e52b69a": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Each employee gets a $1,000 learning budget per calendar year for courses, books, conferences or certifications.\", \"rule\": \"12.1\", \"quote\": \"Each employee gets a $1,000 learning budget per calendar year for courses, books, conferences or certifications.\"}"
  },
  "ddb8f4f5e21290241990da49e43fc9a40803400b0b8a5efa97d2a197cb90e29d": {
   "stop_reason": "end_turn",
