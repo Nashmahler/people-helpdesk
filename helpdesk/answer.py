@@ -34,7 +34,8 @@ Reply with JSON only, one of:
 {{"covered": true, "answer": "<1-3 plain sentences>", "rule": "<rule number, e.g. 1.2>", "quote": "<exact words copied from that rule>"}}
 {{"covered": false}}
 
-Use "covered": false if the rules above don't directly answer the question. Never use outside knowledge."""
+If a rule covers the general case the question falls under (a daily meal allowance answers a question about dinner), answer and say what the rule covers.
+Use "covered": false if no rule above answers the question, or answering would mean assuming something the rules don't say. Never use outside knowledge."""
 
 
 class AnswerError(Exception):
