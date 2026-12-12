@@ -15,13 +15,33 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\", \"rule\": \"5.3\", \"quote\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\"}"
  },
+ "35bca67bc33161ee28a603cf0d202f38d61c112284e925693e83ab37c84584ef": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"You need to tell the People team at least 30 days before moving to a new state, so payroll and taxes can be updated. Since you're moving next month, make sure you notify them soon enough to meet that 30-day window.\", \"rule\": \"10.2\", \"quote\": \"Tell the People team at least 30 days before moving to a new state, so payroll and taxes can be updated.\"}"
+ },
  "3eb7015319a6bd04b9b3705e7fb5fd15a5b407a408f337bfac0b17b9ab2c34c2": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes, you can use a sick day to take your child to the doctor. Sick days can be used for medical appointments and for caring for a family member.\", \"rule\": \"3.2\", \"quote\": \"Sick days can be used for your own illness, medical appointments, or caring for a family member.\"}"
  },
+ "42ec2dd163cf29b342ff62339d00624ba2c3a4df61d583b87579ccf09f5bd4d8": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes. Sick days can be used to care for a family member, and your husband would count as one. Your manager should be told as early as possible on the day you take the leave.\", \"rule\": \"3.2\", \"quote\": \"Sick days can be used for your own illness, medical appointments, or caring for a family member.\"}"
+ },
+ "4d1c4ffa0cebe71973ccfb869b74c9113ebe0cf671ea8d800b9209bfbed2a540": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"You must return your laptop within 10 days of your last day. For a broken or lost laptop, open a ticket in the #it-help Slack channel.\", \"rule\": \"9.3\", \"quote\": \"Laptops must be returned within 10 days of your last day.\"}"
+ },
+ "503df20150c42e89ce46ae2bc461fd9a6575ac835708754046159e51a23269e9": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
  "538f982b339200f3c1f73e5097b150e4fccd2eef2376330026ebf423819ba37d": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": false}"
+ },
+ "56d8f671641df66d8453280cd889f434b525d6ed4d8de49c3257fb7472ef0e93": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, Juneteenth is a paid holiday. Juniper Labs observes it as one of its 11 paid holidays.\", \"rule\": \"2.1\", \"quote\": \"Juniper Labs observes 11 paid holidays: New Year's Day, Martin Luther King Jr. Day, Presidents' Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Thanksgiving Day, the day after Thanksgiving, Christmas Eve and Christmas Day.\"}"
  },
  "5f3058ce52c30eec2f7f7237b7d94f9bd1c50d890b2ed680d2b0dcc40f0ba98b": {
   "stop_reason": "end_turn",
@@ -35,6 +55,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Full-time employees earn 20 days of paid time off per calendar year, accrued at 1.67 days per month.\", \"rule\": \"1.1\", \"quote\": \"Full-time employees earn 20 days of paid time off per calendar year, accrued at 1.67 days per month.\"}"
  },
+ "71ccd95dc5767529183ffaa93e8e9cf86ee11eacbfc14afd5a166468eb34c71d": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"No, you can't expense a $40 lunch without a receipt. Rule 8.1 requires a receipt for any expense over $25, and the expense must also be submitted in Ramp within 30 days of the purchase.\", \"rule\": \"8.1\", \"quote\": \"with a receipt for anything over $25.\"}"
+ },
  "7f919933d9943abe99c625e3f2759b58e2a340ed9649bb6b3b1ed35c2819cf3a": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Juniper Labs matches 100% of your contributions up to 4% of your salary.\", \"rule\": \"6.2\", \"quote\": \"Juniper Labs matches 100% of contributions up to 4% of salary.\"}"
@@ -42,6 +66,14 @@
  "80996676766699af07a8ed4713558cd4af13af2809df29f380ec9b50e1473295": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": false}"
+ },
+ "8a2a43b20c9d5a45fb4a55db827959a6dc8142962402dd8119d113f8358a37a0": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
+ "8d7c7f23d61be865896a2f8b188d858154d8c0a1a7d021eeb0de22512e13a9d1": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"No, your floating holiday does not roll over to next year. It is available for use within the year it is granted and expires if unused.\", \"rule\": \"2.3\", \"quote\": \"It does not carry over.\"}"
  },
  "8e7e7099728922e1bbb39f3b162e3eda100371eaaed55dac0b507b5f2e1d94cb": {
   "stop_reason": "end_turn",
@@ -59,6 +91,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Your medical, dental and vision coverage starts on the first day of the month after your start date.\", \"rule\": \"5.1\", \"quote\": \"Medical, dental and vision coverage start on the first day of the month after your start date.\"}"
  },
+ "c9be852dd53335aaef10b8e898777455ae9733033ffe851a89ccefe351a314fe": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
  "db7b30d3003e3ec720e4853d857f3b932560f2a4b4d434bbfd6c98aeaf3daf05": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Employees are paid twice a month, on the 15th and the last day of the month. If payday falls on a weekend or holiday, pay arrives the business day before.\", \"rule\": \"7.1\", \"quote\": \"Employees are paid twice a month, on the 15th and the last day of the month.\"}"
@@ -67,6 +103,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Working from Portugal for a month is more than 14 days, so you need written approval from the People team before you go. Without that approval, the stay is not permitted under the handbook.\", \"rule\": \"10.3\", \"quote\": \"Working from outside the United States for more than 14 days in a year needs written approval from the People team.\"}"
  },
+ "e40c01a9512a79f8abaf88d9cf4d0b0105aa3604b2dac0d485698482e7985f59": {
+  "stop_reason": "max_tokens",
+  "text": "{\"covered\": true, \"answer\": \"Rule 12.1 gives each employee a $1,000 learning budget per calendar year that can be used for conferences, so the budget covers up to $1,000 of the $1,200 conference. The rules do not say whether"
+ },
  "e5af263ef2da0805c1c6480f1608a67f0134b36e796a287d5befebe3599d5de8": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"No, you don't need a doctor's note for a two-day absence. A doctor's note is only required for absences longer than three consecutive working days.\", \"rule\": \"3.3\", \"quote\": \"A doctor's note is only needed for absences longer than three consecutive working days.\"}"
@@ -74,5 +114,13 @@
  "ea0eb1f92a874797b12d65adf73f691555e3f729c838b20c95367c969c33ea43": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes. Any work expense over $500 needs your manager's approval before you buy it, and a $700 monitor is over that limit.\", \"rule\": \"8.2\", \"quote\": \"Expenses over $500 need your manager's approval before you buy.\"}"
+ },
+ "f8fee9ef790153babb7afc257629bcdf775ce7f50080cab047ea3bbf39f9346d": {
+  "stop_reason": "max_tokens",
+  "text": "{\"covered\": true, \"answer\": \"The handbook sets a meal allowance of $75 per day while traveling. It does not set a separate limit for dinner, so dinner counts toward that daily total.\", \"rule\": \"11."
+ },
+ "fefc25fa9d87ed6fa22fd7fcad27080579540b29ca11a11a99187b48f5040efb": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"No, unused PTO is not paid out when you leave Juniper Labs, unless state law requires it. Your handbook doesn't say whether your state requires a payout, so check with HR about that exception.\", \"rule\": \"1.4\", \"quote\": \"Unused PTO is not paid out at the end of employment, except where state law requires it.\"}"
  }
 }
