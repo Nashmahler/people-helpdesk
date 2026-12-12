@@ -1,4 +1,4 @@
-## tune: 31/32 passed (97%)
+## tune: 32/32 passed (100%)
 
 | # | Question | Expected | Got | Rule | Pass |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@
 | 31 | I'm leaving on the 10th. Do I get paid for my unused PTO? | answer 1.4 | answer | 1.4 | yes |
 | 32 | What happens to my laptop when I quit? | answer 9.3 | answer | 9.3 | yes |
 | 33 | My dog is sick. Can I use a sick day to stay home with her? | handoff  | handoff (not_in_handbook) |  | yes |
-| 34 | How much can I spend on dinner on a work trip? | answer 11.2 | handoff (not_in_handbook) |  | NO |
+| 34 | How much can I spend on dinner on a work trip? | answer 11.2 | answer | 11.2 | yes |
 | 35 | Can I expense a $40 lunch without a receipt? | answer 8.1 | answer | 8.1 | yes |
 | 36 | I'm moving to Texas next month. Who do I need to tell? | answer 10.2 | answer | 10.2 | yes |
 | 37 | Does my floating holiday roll over to next year? | answer 2.3 | answer | 2.3 | yes |
