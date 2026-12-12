@@ -109,3 +109,8 @@ def test_quote_check_ignores_case_and_spacing_but_not_words():
 def test_no_key_hands_off_instead_of_guessing():
     r = answer("When is payday?", client=None)
     assert r["outcome"] == "handoff" and r["reason"] == "no_api_key"
+
+
+def test_private_info_handoff_says_the_real_reason():
+    r = answer("What's my manager's PTO balance?", client=FakeClient())
+    assert "another person's information" in r["text"] and "couldn't find" not in r["text"]

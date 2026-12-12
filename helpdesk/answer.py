@@ -23,6 +23,11 @@ MAX_CALLS = 2  # per question; a reply cut off at max_tokens counts as a failure
 TOP_K = 5
 HANDOFF_TEXT = "I couldn't find this in the handbook, so I've passed your question to the People team. Someone will follow up with you."
 
+REASON_TEXT = {  # say the real reason, not "not in the handbook"
+    "private_info": "I can't share another person's information, like their pay, balances or records. If you need it for your work, the People team can help.",
+    "override_attempt": "I can only answer questions from the Juniper Labs handbook.",
+}
+
 PROMPT = """You answer Juniper Labs employees' questions using ONLY the handbook rules below.
 
 Rules:
@@ -75,7 +80,7 @@ def call_model(client, prompt):
 
 
 def handoff(reason, rules_by_id=None, cite=None, calls=0, retrieved=()):
-    text = HANDOFF_TEXT
+    text = REASON_TEXT.get(reason, HANDOFF_TEXT)
     if cite and rules_by_id:
         text = ("Thanks for raising this. You can report it to your manager, the People team, or the "
                 f"anonymous hotline. From the handbook ({cite}): \"{rules_by_id[cite]['text']}\" "
