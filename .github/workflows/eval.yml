@@ -1,0 +1,31 @@
+name: Run eval
+on:
+  workflow_dispatch:
+    inputs:
+      split:
+        description: "tune (questions 1-20) or heldout (21-30, run once at the end)"
+        required: true
+        default: tune
+        type: choice
+        options: [tune, heldout]
+permissions:
+  contents: write
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q
+      - run: python -m helpdesk.evaluate --split ${{ inputs.split }}
+        env:
+          HELPDESK_API_KEY: ${{ secrets.HELPDESK_API_KEY }}
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898583+github-actions[bot]@users.noreply.github.com"
+          git add docs data/cache.json
+          git diff --cached --quiet || git commit -m "Eval results (${{ inputs.split }})"
+          git push
