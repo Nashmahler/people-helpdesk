@@ -32,7 +32,7 @@ class CachedClient:
         self.live_calls = 0
 
     def create(self, **kw):
-        key = hashlib.sha256(json.dumps([MODEL, kw["messages"]], sort_keys=True).encode()).hexdigest()
+        key = hashlib.sha256(json.dumps([MODEL, kw.get("max_tokens"), kw["messages"]], sort_keys=True).encode()).hexdigest()
         if key not in self.cache:
             resp = self.client.messages.create(**kw)
             self.live_calls += 1

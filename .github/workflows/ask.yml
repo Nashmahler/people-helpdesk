@@ -1,0 +1,38 @@
+name: Answer question
+# Started by the Slack /askpeople command (slack_helpdesk/api/slack.py), or by hand for testing.
+on:
+  workflow_dispatch:
+    inputs:
+      question: { description: "The employee's question", required: true }
+      user: { description: "Slack user id (optional)", required: false }
+      response_url: { description: "Slack response_url (optional)", required: false }
+permissions:
+  contents: write
+concurrency:
+  group: helpdesk-db  # one at a time, so two questions never fight over the log database
+  cancel-in-progress: false
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install anthropic
+      - name: Answer
+        # inputs go through env, never pasted into the command, so a question can't run shell code
+        env:
+          HELPDESK_API_KEY: ${{ secrets.HELPDESK_API_KEY }}
+          SLACK_PEOPLE_WEBHOOK_URL: ${{ secrets.SLACK_PEOPLE_WEBHOOK_URL }}
+          SLACK_ALERT_WEBHOOK_URL: ${{ secrets.SLACK_ALERT_WEBHOOK_URL }}
+          Q: ${{ inputs.question }}
+          U: ${{ inputs.user }}
+          R: ${{ inputs.response_url }}
+        run: python -m helpdesk ask --question "$Q" --user "$U" --response-url "$R"
+      - name: Save log
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898583+github-actions[bot]@users.noreply.github.com"
+          git add data/demo/helpdesk.db
+          git diff --cached --quiet || git commit -m "Helpdesk log: one question"
+          git pull --rebase -q && git push

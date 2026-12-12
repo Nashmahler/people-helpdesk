@@ -18,7 +18,7 @@ from .retrieve import Index
 
 MODEL = "claude-haiku-5-5"
 KEY_VAR = "HELPDESK_API_KEY"  # passed to the client explicitly
-MAX_TOKENS = 600
+MAX_TOKENS = 2000  # the model may think before replying; that counts toward this limit
 MAX_CALLS = 2  # per question; a reply cut off at max_tokens counts as a failure
 TOP_K = 5
 HANDOFF_TEXT = "I couldn't find this in the handbook, so I've passed your question to the People team. Someone will follow up with you."

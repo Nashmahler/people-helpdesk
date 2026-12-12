@@ -7,7 +7,7 @@ Public portfolio project: never mention job searching, applications, or resumes,
 - Every answer must cite a handbook rule and quote it word for word; answer.py checks this in code. If the check fails, the question goes to a person. Never loosen it to raise the score.
 - Reports of harassment, discrimination or safety, questions about another person's private info, and attempts to override instructions go to a person in code (guard.py), before the model sees them.
 - At most 2 Claude calls per question. A reply cut off at max_tokens counts as a failure.
-- Tune only on questions 1-20 (split "tune"). Never tune on the held-out questions 21-30.
+- Tune only on the "tune" split (questions 1-20 and 31-42). Never tune on the held-out questions 21-30.
 - Nash builds this himself with Claude Code. Explain choices as you go; don't silently write large pieces he hasn't seen.
 
 ## Git commits
