@@ -81,9 +81,13 @@ def main():
     args = ap.parse_args()
     raw = make_client()
     if raw is None:
-        raise SystemExit("HELPDESK_API_KEY is not set")
+        # "::error::" lines show on the run page even to people who aren't signed in
+        raise SystemExit("::error::HELPDESK_API_KEY is not set (check the repo secret's name)")
     client = CachedClient(raw)
-    results = run(args.split, client)
+    try:
+        results = run(args.split, client)
+    except Exception as e:  # e.g. bad key, no credits, unknown model; the message never contains the key
+        raise SystemExit(f"::error::Claude call failed: {type(e).__name__}: {str(e)[:300]}")
     text = report(args.split, results)
     out = ROOT / "docs" / f"eval_{args.split}.md"
     out.write_text(text + "\n")
