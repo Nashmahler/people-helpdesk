@@ -1,0 +1,28 @@
+name: Weekly report
+on:
+  schedule:
+    - cron: "23 15 * * 1"  # Mondays, 8:23am Denver time
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: helpdesk-db
+  cancel-in-progress: false
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Build and post report
+        env:
+          SLACK_PEOPLE_WEBHOOK_URL: ${{ secrets.SLACK_PEOPLE_WEBHOOK_URL }}
+        run: python -m helpdesk.report --post
+      - name: Save report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898583+github-actions[bot]@users.noreply.github.com"
+          git add docs/weekly_report.md
+          git diff --cached --quiet || git commit -m "Weekly helpdesk report"
+          git pull --rebase -q && git push
