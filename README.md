@@ -41,7 +41,7 @@ Results: `docs/eval_tune.md`, `docs/eval_heldout.md`.
 Every Monday (or from the **Weekly report** button) the helpdesk posts to the People team: how many questions came in, how many it answered, why the rest went to a person, the most-asked rules, and the questions the handbook couldn't answer. Those are the gaps worth adding to the handbook. Computed in code from the log, no Claude calls. Latest: `docs/weekly_report.md`.
 
 ## Tests
-33 offline tests (`python -m pytest`): search, the guard, the quote check, the 2-call cap, cut-off replies, Slack signature checks, logging privacy, alerts, the daily cap, and the report.
+31 offline tests (`python -m pytest`): search, the guard, the quote check, the 2-call cap, cut-off replies, Slack signature checks, logging privacy, alerts, the daily cap, and the report.
 
 ## Known gaps
 - Replies take about 30 seconds, because answers run in GitHub Actions to keep this free. A real deployment would answer from a small server in a couple of seconds.
