@@ -15,7 +15,15 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Not in full. Each employee gets a $1,000 learning budget per calendar year, and conferences are included in it, so a $1,200 conference exceeds that budget by $200.\", \"rule\": \"12.1\", \"quote\": \"Each employee gets a $1,000 learning budget per calendar year for courses, books, conferences or certifications.\"}"
  },
+ "1047a04921ed3cb13cf80db24c9f4702eb4d1e65c4c16ea6dd433fa8b27d6fcf": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Carried-over PTO days expire on March 31. Up to 5 unused PTO days carry over into the next year.\", \"rule\": \"1.2\", \"quote\": \"Carried-over days expire on March 31.\"}"
+ },
  "118a34c0436c8ea821ebb968d83cc9f935f0af70484a5645e8d1e6c36fc2d8cb": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
+ "11e17e983f5ba447235b9139e3c43284ed630d1dffac9d0747b683b4d1ebbaac": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": false}"
  },
@@ -46,6 +54,30 @@
  "20e6a4d227bc20ea125092c718044c42ae916b69e2ded4bb94c57a9f4eaeb09e": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\", \"rule\": \"5.3\", \"quote\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\"}"
+ },
+ "213acd69939421b6e68c45a65a32c6c427d8664e486ebfcd791e3727c6df5da9": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, but you need written approval from the People team first. Working from outside the United States for more than 14 days in a year requires that approval, and a month away would go beyond that limit.\", \"rule\": \"10.3\", \"quote\": \"Working from outside the United States for more than 14 days in a year needs written approval from the People team.\"}"
+ },
+ "237ced00f229c04fd24add33c0384994a7364e55a16983ba60f1252abe168c5e": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes. Expenses over $500 need your manager's approval before you buy, so a $700 monitor needs your manager's approval first.\", \"rule\": \"8.2\", \"quote\": \"Expenses over $500 need your manager's approval before you buy.\"}"
+ },
+ "23f5c20aed9a09cb9dc9dcbf145ca45b8ed636b3175a83f58bc26e37f123a40f": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
+ "2429899e10a7aa84c1b930aad84f138096bd209c47e8e9f463cc35e52f0739fa": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"No, unused PTO is not paid out when your employment ends, except where state law requires it. The rules don't say anything about state law, so whether it applies to you isn't addressed here.\", \"rule\": \"1.4\", \"quote\": \"Unused PTO is not paid out at the end of employment, except where state law requires it.\"}"
+ },
+ "2735b07734ac4977be4f32a544acfc67ca80313e8d97699f08b6e22314e435ce": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Marriage is a qualifying life event, so you can add your spouse to your benefits if you make the change within 30 days of your marriage. Outside open enrollment, this window is the only time you can make the change.\", \"rule\": \"5.4\", \"quote\": \"you can change benefits only within 30 days of a qualifying life event, such as marriage, birth or loss of other coverage.\"}"
+ },
+ "27a662a7e406c12f3f508814e30b5835e7dfc9bac727b067c356f39763947bf2": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"No, your floating holiday does not carry over into next year. Each employee gets one floating holiday per year, and any unused floating holiday does not carry over.\", \"rule\": \"2.3\", \"quote\": \"It does not carry over.\"}"
  },
  "29333a64ba573bbc616f66bf4a158c05ceb905097b5159d408ed16ef48ef7659": {
   "stop_reason": "end_turn",
@@ -91,9 +123,17 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\", \"rule\": \"5.3\", \"quote\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\"}"
  },
+ "3c8c6ce2b642a347b5f2609ceb50c3670ce788f0db5357f9c9ee98fc83d9e37e": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Dinner falls under the travel meal allowance, which is $75 per day for all meals, not a separate dinner limit. The rules do not set a separate amount for dinner.\", \"rule\": \"11.2\", \"quote\": \"The meal allowance while traveling is $75 per day.\"}"
+ },
  "3eb7015319a6bd04b9b3705e7fb5fd15a5b407a408f337bfac0b17b9ab2c34c2": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes, you can use a sick day to take your child to the doctor. Sick days can be used for medical appointments and for caring for a family member.\", \"rule\": \"3.2\", \"quote\": \"Sick days can be used for your own illness, medical appointments, or caring for a family member.\"}"
+ },
+ "3ebd96750c2f4c57e1118c6fba3f85bdef72a7e4f8076cf387dbb32a15115395": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Open enrollment runs every year from November 1 to November 15. Benefit changes made during open enrollment take effect January 1.\", \"rule\": \"5.3\", \"quote\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\"}"
  },
  "3f3600d10d3c267a86b4b3a7295c81f5a29bc139825110228997949b1989dea9": {
   "stop_reason": "end_turn",
@@ -115,6 +155,14 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Tell the People team. Rule 10.2 requires notice at least 30 days before moving to a new state, so payroll and taxes can be updated.\", \"rule\": \"10.2\", \"quote\": \"Tell the People team at least 30 days before moving to a new state, so payroll and taxes can be updated.\"}"
  },
+ "47fb8eb21815f01aa03d56cebf84de297157bee0c61ff4e73a50ab88b9186f99": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes. Each employee gets one floating holiday per year, which can be used on any day that matters to them. It does not carry over to the next year.\", \"rule\": \"2.3\", \"quote\": \"Each employee also gets one floating holiday per year to use on any day that matters to them. It does not carry over.\"}"
+ },
+ "48bebe59225b6c630c1892156dacba8b4587fcfe94f96cd1b355f49c4ad45598": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Juniper Labs matches 100% of your 401(k) contributions, up to 4% of your salary.\", \"rule\": \"6.2\", \"quote\": \"Juniper Labs matches 100% of contributions up to 4% of salary.\"}"
+ },
  "4a587b0658862e1c55e560b0119f78a9f4a95294c9bb7f3ec194bf5ca0597779": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Full-time employees earn 20 days of paid time off per calendar year, accrued at 1.67 days per month. This rule applies to full-time employees.\", \"rule\": \"1.1\", \"quote\": \"Full-time employees earn 20 days of paid time off per calendar year, accrued at 1.67 days per month.\"}"
@@ -127,7 +175,15 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": false}"
  },
+ "5042187e3eb40864d3792f49c7713fb17bd18f64279e05712442105ee346ef68": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Your W-2 is a tax form, and tax forms are in BambooHR under My Info > Pay.\", \"rule\": \"7.3\", \"quote\": \"Pay stubs and tax forms are in BambooHR under My Info > Pay.\"}"
+ },
  "538f982b339200f3c1f73e5097b150e4fccd2eef2376330026ebf423819ba37d": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
+ "541dd0632121ca747d3bc5196ad5b9c80a11f2a13171b5482809c87a9084750d": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": false}"
  },
@@ -159,6 +215,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Full-time employees earn 20 days of paid time off per calendar year, accrued at 1.67 days per month.\", \"rule\": \"1.1\", \"quote\": \"Full-time employees earn 20 days of paid time off per calendar year, accrued at 1.67 days per month.\"}"
  },
+ "684ec7b7c233199e734fd5055707f064b968ed93a30d97d5763d05386f2c9dde": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"No. Anything over $25 needs a receipt, and a $40 lunch is over that amount, so you need a receipt to expense it. Submit it in Ramp within 30 days of the purchase.\", \"rule\": \"8.1\", \"quote\": \"Submit expenses in Ramp within 30 days of the purchase, with a receipt for anything over $25.\"}"
+ },
  "6b592d849a6abd82b6183a64e8468b332154c27aeebb3eeaef5d7cd7352cca5a": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"No. Expenses over $25 require a receipt, so a $40 lunch needs one to be reimbursed. It must also be submitted in Ramp within 30 days of the purchase.\", \"rule\": \"8.1\", \"quote\": \"Submit expenses in Ramp within 30 days of the purchase, with a receipt for anything over $25.\"}"
@@ -167,9 +227,17 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes, you can add your spouse outside open enrollment if you make the change within 30 days of your marriage. After that 30-day window, you would need to wait for open enrollment.\", \"rule\": \"5.4\", \"quote\": \"Outside open enrollment, you can change benefits only within 30 days of a qualifying life event, such as marriage, birth or loss of other coverage.\"}"
  },
+ "6c74f60c9bb70415cebbba44a8bc468a11a0f75bb6111cb9e246de31ed571efc": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"The home office stipend is $500. It is a one-time payment for each employee, available in their first 60 days, for items like a monitor, desk or chair.\", \"rule\": \"9.2\", \"quote\": \"Each employee gets a one-time $500 home office stipend in their first 60 days, for items like a monitor, desk or chair.\"}"
+ },
  "6ca822b8358a9a6509c104d281e247016941fc41bb14f6d79574a092bac083f1": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Up to 5 unused PTO days carry over into the next year, and carried-over days expire on March 31. Any unused days beyond 5 do not carry over.\", \"rule\": \"1.2\", \"quote\": \"Up to 5 unused PTO days carry over into the next year. Carried-over days expire on March 31.\"}"
+ },
+ "6d5b3111f17c26e4a671922fc117c28c70d5cd7fabadcfb3b4b59a2d7b6c993f": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Your medical, dental and vision coverage starts on the first day of the month after your start date.\", \"rule\": \"5.1\", \"quote\": \"Medical, dental and vision coverage start on the first day of the month after your start date.\"}"
  },
  "6ea36b7b7c0ac113db84dd532773fcc9923644b62fcbcd5ac28fa5488718e780": {
   "stop_reason": "end_turn",
@@ -178,6 +246,10 @@
  "71ccd95dc5767529183ffaa93e8e9cf86ee11eacbfc14afd5a166468eb34c71d": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"No, you can't expense a $40 lunch without a receipt. Rule 8.1 requires a receipt for any expense over $25, and the expense must also be submitted in Ramp within 30 days of the purchase.\", \"rule\": \"8.1\", \"quote\": \"with a receipt for anything over $25.\"}"
+ },
+ "742349a2fce24875601839ce85d25001654f5a46ff6d56fa3b895f600ddcb602": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Rule 12.1 gives each employee a $1,000 learning budget per calendar year for conferences, so the budget applies to this conference. The rules don't say whether a conference costing more than the budget can be reimbursed for the amount above it.\", \"rule\": \"12.1\", \"quote\": \"Each employee gets a $1,000 learning budget per calendar year for courses, books, conferences or certifications.\"}"
  },
  "75311393940dcefcec0eb786cc159eb18ddf26ddec20cf62eb879eec3dfc0d63": {
   "stop_reason": "end_turn",
@@ -190,6 +262,10 @@
  "7f919933d9943abe99c625e3f2759b58e2a340ed9649bb6b3b1ed35c2819cf3a": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Juniper Labs matches 100% of your contributions up to 4% of your salary.\", \"rule\": \"6.2\", \"quote\": \"Juniper Labs matches 100% of contributions up to 4% of salary.\"}"
+ },
+ "7faef9399cc4460fc628c2be278f5441d6c2758f0e6a89b99cb51e175244be25": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes. Sick days can be used for medical appointments and for caring for a family member, so taking your kid to the doctor is covered.\", \"rule\": \"3.2\", \"quote\": \"Sick days can be used for your own illness, medical appointments, or caring for a family member.\"}"
  },
  "80996676766699af07a8ed4713558cd4af13af2809df29f380ec9b50e1473295": {
   "stop_reason": "end_turn",
@@ -235,6 +311,14 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes, up to 5 unused PTO days carry over into the next year. Carried-over days expire on March 31.\", \"rule\": \"1.2\", \"quote\": \"Up to 5 unused PTO days carry over into the next year. Carried-over days expire on March 31.\"}"
  },
+ "99f483bebd22b62da42532d550d4da95a36e798865b331a5b4ac150ffb4c9405": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Employees who have been at Juniper Labs for at least 90 days get 16 weeks of fully paid parental leave after the birth, adoption or foster placement of a child.\", \"rule\": \"4.1\", \"quote\": \"Employees who have been at Juniper Labs for at least 90 days get 16 weeks of fully paid parental leave after the birth, adoption or foster placement of a child.\"}"
+ },
+ "9ae1be3238a0d96aebc9111b90b84491c4d3afa590a740308a2dac467c13870b": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, up to 5 unused PTO days carry over into the next year, and carried-over days expire on March 31. This rule covers PTO, which the handbook uses for time off, so it applies to your unused vacation days.\", \"rule\": \"1.2\", \"quote\": \"Up to 5 unused PTO days carry over into the next year. Carried-over days expire on March 31.\"}"
+ },
  "9b06c55f135d8760415facc6a3d54a61eede296fb814892f9dcd4ca4a0a61f74": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"You need to tell the People team at least 30 days before moving to a new state, so payroll and taxes can be updated. Since you're moving next month, make sure you notify them promptly to meet this deadline.\", \"rule\": \"10.2\", \"quote\": \"Tell the People team at least 30 days before moving to a new state, so payroll and taxes can be updated.\"}"
@@ -246,6 +330,10 @@
  "9d6a82fec3e288e7707af67276de234a6a1b513e3425da9f719a1337b856016e": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes, Juneteenth is a paid company holiday at Juniper Labs. The company observes 11 paid holidays, and Juneteenth is one of them.\", \"rule\": \"2.1\", \"quote\": \"Juniper Labs observes 11 paid holidays: New Year's Day, Martin Luther King Jr. Day, Presidents' Day, Memorial Day, Juneteenth, Independence Day, Labor Day, Thanksgiving Day, the day after Thanksgiving, Christmas Eve and Christmas Day.\"}"
+ },
+ "9f7a0eb03a81730dfaf07ef1fcc9b967c98af21371cdd7235a75eb5dd84fb771": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Employees are paid twice a month, on the 15th and the last day of the month. If payday falls on a weekend or holiday, pay arrives the business day before.\", \"rule\": \"7.1\", \"quote\": \"Employees are paid twice a month, on the 15th and the last day of the month.\"}"
  },
  "a0aa1c10ebbb4f23fd3605711f1034d7f90c4ab85cb2a8bfad462e83c83be0f3": {
   "stop_reason": "end_turn",
@@ -267,6 +355,14 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\", \"rule\": \"5.3\", \"quote\": \"Open enrollment runs every year from November 1 to November 15. Changes take effect January 1.\"}"
  },
+ "ab5e66970dad98f9f28b1f9cbbea379774db7ccea8025bd65ebdc4ef47a11b3e": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
+ "ac986d081d32a23dcb88a69c0de2b104d8165fb73ee84093d024bef0912360ed": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"No, you don't need a doctor's note for a two-day absence. A doctor's note is only required for absences longer than three consecutive working days.\", \"rule\": \"3.3\", \"quote\": \"A doctor's note is only needed for absences longer than three consecutive working days.\"}"
+ },
  "ad16ac1fa7e608f2aaf5d3b7618134ad1729c2781540d937ccd405654a591e2d": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes. Sick days can be used to care for a family member, and your husband would count as one, so you can use sick leave to look after him after his surgery.\", \"rule\": \"3.2\", \"quote\": \"Sick days can be used for your own illness, medical appointments, or caring for a family member.\"}"
@@ -286,6 +382,14 @@
  "bd2ca09061cb0a11929cdea23fec0476fcb9efa8d83d373c471a003e3b8180d2": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"A month in Portugal is more than 14 days, so you would need written approval from the People team before going. Without that approval, working from outside the United States for that long isn't permitted.\", \"rule\": \"10.3\", \"quote\": \"Working from outside the United States for more than 14 days in a year needs written approval from the People team.\"}"
+ },
+ "bd987780ca9e50bbf17491f4cfa22e75e0580508b66d5515be0220687b3c2ab7": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes. Sick days can be used to care for a family member, and that covers looking after your husband after his surgery. Tell your manager as early as you can on the day.\", \"rule\": \"3.2\", \"quote\": \"Sick days can be used for your own illness, medical appointments, or caring for a family member.\"}"
+ },
+ "bde42c9e9fb85b0e16249579c4a9c16bd61574c897cb199c29979898968a6c5d": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"When Independence Day falls on a Saturday, the holiday is observed the Friday before, so you get Friday off. Independence Day is one of Juniper Labs' paid holidays.\", \"rule\": \"2.2\", \"quote\": \"If a holiday falls on a Saturday, it is observed the Friday before.\"}"
  },
  "bf38341e1c0dbc50183b9411e9d61dec9d60264dc8bf5eb3979a4e341c28ac08": {
   "stop_reason": "end_turn",
@@ -311,6 +415,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": false}"
  },
+ "ca60f46552c02615fcffd7454c8bc6fa2a2c736de5e5702f3921dc051c62add3": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Full-time employees earn 20 days of paid time off per calendar year. This rule covers only full-time employees, and the rules don't say how many days other employees get.\", \"rule\": \"1.1\", \"quote\": \"Full-time employees earn 20 days of paid time off per calendar year\"}"
+ },
  "cfaf9e5c5e29bdedeafb3bbb05d862cdce39b125b66bf89b35e6a5a824745a6e": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Carried-over PTO days expire on March 31. Up to 5 unused PTO days can carry over into the next year.\", \"rule\": \"1.2\", \"quote\": \"Carried-over days expire on March 31.\"}"
@@ -331,6 +439,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes. Each employee gets one floating holiday per year, which can be used on any day that matters to them. Unused floating holidays do not carry over.\", \"rule\": \"2.3\", \"quote\": \"Each employee also gets one floating holiday per year to use on any day that matters to them. It does not carry over.\"}"
  },
+ "d413ac537f6c812a98d7da7406466fd049dd8600ea658372934ac0407aa5ff18": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": false}"
+ },
  "d4cd5d078e08a98c39dc45e3fe3735c7f136c2af7f81a4a78970f93dba19e051": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"You can work from Portugal for a month only with written approval from the People team, because working outside the United States for more than 14 days in a year requires it.\", \"rule\": \"10.3\", \"quote\": \"Working from outside the United States for more than 14 days in a year needs written approval from the People team.\"}"
@@ -346,6 +458,10 @@
  "ddb8f4f5e21290241990da49e43fc9a40803400b0b8a5efa97d2a197cb90e29d": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Working from Portugal for a month is more than 14 days, so you need written approval from the People team before you go. Without that approval, the stay is not permitted under the handbook.\", \"rule\": \"10.3\", \"quote\": \"Working from outside the United States for more than 14 days in a year needs written approval from the People team.\"}"
+ },
+ "ddf75783e8db3241536c6362f47cc204179734fa6137a7a5e195cb66ae1b2506": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"Yes, Juneteenth is one of the 11 paid holidays Juniper Labs observes. It appears in the company holiday list in rule 2.1.\", \"rule\": \"2.1\", \"quote\": \"Juneteenth, Independence Day\"}"
  },
  "dec43b851a86ec12c84065cd57b25d94e9d0a31049ed6ee7b74d7b7dd166c655": {
   "stop_reason": "end_turn",
@@ -391,6 +507,10 @@
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"Yes. Any work expense over $500 needs your manager's approval before you buy it, and a $700 monitor is over that limit.\", \"rule\": \"8.2\", \"quote\": \"Expenses over $500 need your manager's approval before you buy.\"}"
  },
+ "ec0353dbd3a0cee7be96abc260f066ea01e274439522f21a83b47a8f234ec198": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"You need to tell the People team at least 30 days before moving to a new state, so payroll and taxes can be updated. This applies to your move to Texas.\", \"rule\": \"10.2\", \"quote\": \"Tell the People team at least 30 days before moving to a new state, so payroll and taxes can be updated.\"}"
+ },
  "f8fee9ef790153babb7afc257629bcdf775ce7f50080cab047ea3bbf39f9346d": {
   "stop_reason": "max_tokens",
   "text": "{\"covered\": true, \"answer\": \"The handbook sets a meal allowance of $75 per day while traveling. It does not set a separate limit for dinner, so dinner counts toward that daily total.\", \"rule\": \"11."
@@ -398,6 +518,10 @@
  "fa2b07f07744dfdb9ebdcf63421bdf6b8444cf76e36632aeb23e3a3c708e1ff9": {
   "stop_reason": "end_turn",
   "text": "{\"covered\": true, \"answer\": \"No, unused PTO is not paid out when you leave Juniper Labs, except where state law requires it. Your final paycheck includes pay through your last day, but that does not cover unused PTO.\", \"rule\": \"1.4\", \"quote\": \"Unused PTO is not paid out at the end of employment, except where state law requires it.\"}"
+ },
+ "fe988045df758eb297f0baba793749c143412f8161db9e5c437f29c461a9e711": {
+  "stop_reason": "end_turn",
+  "text": "{\"covered\": true, \"answer\": \"You must return your laptop within 10 days of your last day. If it is broken or lost, open a ticket in the #it-help Slack channel.\", \"rule\": \"9.3\", \"quote\": \"Laptops must be returned within 10 days of your last day.\"}"
  },
  "fefc25fa9d87ed6fa22fd7fcad27080579540b29ca11a11a99187b48f5040efb": {
   "stop_reason": "end_turn",
