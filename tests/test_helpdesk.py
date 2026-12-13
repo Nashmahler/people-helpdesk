@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 
 from helpdesk import guard
-from helpdesk.answer import MAX_CALLS, answer, quote_ok
+from helpdesk.answer import MAX_CALLS, answer, numbers, quote_ok
 from helpdesk.handbook import load_rules
 from helpdesk.retrieve import Index
 
@@ -114,3 +114,22 @@ def test_no_key_hands_off_instead_of_guessing():
 def test_private_info_handoff_says_the_real_reason():
     r = answer("What's my manager's PTO balance?", client=FakeClient())
     assert "another person's information" in r["text"] and "couldn't find" not in r["text"]
+
+
+def test_wrong_number_above_a_real_quote_goes_to_a_person():
+    c = FakeClient({"covered": True, "answer": "You get 25 days a year.", "rule": "1.1",
+                    "quote": "earn 20 days of paid time off per calendar year"})
+    r = answer("How many PTO days do I get a year?", client=c)
+    assert r["outcome"] == "handoff" and r["reason"] == "number_not_in_quote"
+
+
+def test_numbers_from_rule_or_question_pass():
+    c = FakeClient({"covered": True, "answer": "Your $1,200 conference is over the $1,000 yearly budget.",
+                    "rule": "12.1", "quote": "Each employee gets a $1,000 learning budget per calendar year"})
+    r = answer("Can I get reimbursed for a $1200 conference?", client=c)
+    assert r["outcome"] == "answer"
+
+
+def test_number_extraction():
+    assert numbers("$1,000 and 1.67 days, 16 weeks.") == {"1000", "1.67", "16"}
+    assert numbers("The 401(k) match, see rule 6.2") == set()

@@ -8,7 +8,7 @@ Juniper Labs and its handbook are fictional.
 1. **Guard (code):** reports of harassment or safety concerns, questions about someone else's private info, and attempts to override the agent go straight to the People team. Claude never sees them.
 2. **Search (code):** finds the 5 handbook rules most likely to answer the question (keyword search, no embeddings).
 3. **Answer (Claude):** answers using only those rules, and must return the rule number and a quote copied from it.
-4. **Check (code):** the quote must appear word for word in the cited rule. If it doesn't, or Claude says the handbook doesn't cover it, the question goes to a person. No guessing.
+4. **Check (code):** the quote must appear word for word in the cited rule, and every number in the answer must appear in that rule (so "25 days" can't sit above a quote that says 20). If either check fails, or Claude says the handbook doesn't cover it, the question goes to a person. No guessing.
 
 At most 2 Claude calls per question.
 
@@ -34,6 +34,8 @@ What the harder questions caught:
 2. **Too careful.** "How much can I spend on dinner on a work trip?" went to a person because the handbook says "meal allowance," not "dinner." Told the model a general rule answers a specific case, then checked the "can I use a sick day for my dog?" question still goes to a person. It does.
 
 Search found the right rule for every answerable tuning question after adding everyday synonyms (dinner -> meal, trip -> travel).
+
+Later, reviewing my own build, I found a gap: the code proved the quote was real but not that the answer sentence matched it. Added a second check: every number in the answer must appear in the cited rule.
 
 Results: `docs/eval_tune.md`, `docs/eval_heldout.md`.
 

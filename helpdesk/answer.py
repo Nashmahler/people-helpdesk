@@ -5,8 +5,9 @@ Flow (one Claude call per question, at most 2 if the first reply is unusable):
   2. retrieve.py finds the 5 most relevant handbook rules
   3. Claude answers using only those rules and must return the rule number plus
      a quote copied from it
-  4. code checks the quote appears word for word in that rule; if not, or if
-     Claude says the handbook doesn't cover it -> person. No guessing.
+  4. code checks the quote appears word for word in that rule, and every number
+     in the answer appears in that rule; if not, or if Claude says the handbook
+     doesn't cover it -> person. No guessing.
 """
 import json
 import os
@@ -40,6 +41,7 @@ Reply with JSON only, one of:
 {{"covered": false}}
 
 If a rule covers the general case the question falls under (a daily meal allowance answers a question about dinner), answer and say what the rule covers.
+Only use numbers and dates that appear in the rule or the question. Don't do math or work out new dates (say "the Friday before", not a date you calculated).
 Use "covered": false if no rule above answers the question, or answering would mean assuming something the rules don't say. Never use outside knowledge."""
 
 
@@ -54,6 +56,23 @@ def norm(s):
 def quote_ok(quote, rule_text):
     q = norm(quote).strip(" .\"")
     return len(q) >= 8 and q in norm(rule_text)
+
+
+NUM_RE = re.compile(r"\d[\d,]*(?:\.\d+)?")
+IGNORE_RE = re.compile(r"401\s*\(?k\)?|\b(?:rule|section)\s+\d+(?:\.\d+)?", re.I)
+
+
+def numbers(text):
+    """Every number in the text, normalized: "$1,000" -> "1000", "1.67" stays "1.67".
+    Skips "401(k)" and references like "rule 5.3", which aren't claims."""
+    text = IGNORE_RE.sub(" ", text)
+    return {n.replace(",", "").rstrip(".") for n in NUM_RE.findall(text)}
+
+
+def numbers_ok(answer_text, rule_text, question):
+    """Every number in Claude's answer must appear in the cited rule (or the question itself).
+    Stops a wrong answer ("25 days") sitting above a real quote that says 20."""
+    return numbers(answer_text) <= (numbers(rule_text) | numbers(question))
 
 
 def make_client():
@@ -120,6 +139,8 @@ def answer(question, client=None, rules=None, index=None):
         return handoff("cited_rule_not_retrieved", calls=calls, retrieved=ids)
     if not quote_ok(quote, by_id[rule]["text"]):
         return handoff("quote_not_in_rule", calls=calls, retrieved=ids)
+    if not numbers_ok(str(data.get("answer", "")), by_id[rule]["text"], question):
+        return handoff("number_not_in_quote", calls=calls, retrieved=ids)
     return {"outcome": "answer", "reason": None, "rule": rule, "quote": quote, "calls": calls,
             "text": f"{data.get('answer', '').strip()}\n\nFrom the handbook ({rule}): \"{quote}\"",
             "retrieved": ids}
